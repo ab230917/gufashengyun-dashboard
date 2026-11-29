@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-11-28T10:54:31.227879+08:00",
+  "lastUpdated": "2026-11-29T13:35:31.155356+08:00",
   "month": "2026-11",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 342200,
-    "totalRate": 57.03,
-    "regularCompleted": 293960,
+    "totalCompleted": 355200,
+    "totalRate": 59.2,
+    "regularCompleted": 306960,
     "liveCompleted": 48240,
     "liveOrdersCompleted": 17,
-    "leadsCompleted": 90,
-    "totalOrders": 128,
-    "avgOrderValue": 2673,
+    "leadsCompleted": 95,
+    "totalOrders": 133,
+    "avgOrderValue": 2670,
     "leadsTarget": 1010
   },
   "team": [
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 79,
-      "orders": 103,
-      "completed": 278680,
+      "leads": 84,
+      "orders": 108,
+      "completed": 291680,
       "target": 300000,
-      "rate": 92.89,
-      "conversionRate": 130.4,
+      "rate": 97.23,
+      "conversionRate": 128.6,
       "regular": {
-        "completed": 230440,
+        "completed": 243440,
         "target": 185698,
-        "orders_completed": 86
+        "orders_completed": 91
       },
       "live": {
         "completed": 48240,
@@ -108,13 +108,13 @@ const DASHBOARD_DATA = {
     "regular": [
       {
         "name": "古法身韵视频号",
-        "amount": 117720,
-        "orders": 42
+        "amount": 125360,
+        "orders": 45
       },
       {
         "name": "古法身韵抖音",
-        "amount": 84260,
-        "orders": 33
+        "amount": 86940,
+        "orders": 34
       },
       {
         "name": "古法身韵小红书",
@@ -122,14 +122,14 @@ const DASHBOARD_DATA = {
         "orders": 14
       },
       {
-        "name": "转介绍",
-        "amount": 14380,
+        "name": "张涵之小红书",
+        "amount": 15280,
         "orders": 6
       },
       {
-        "name": "张涵之小红书",
-        "amount": 12600,
-        "orders": 5
+        "name": "转介绍",
+        "amount": 14380,
+        "orders": 6
       },
       {
         "name": "陈九舞抖音",
@@ -423,6 +423,24 @@ const DASHBOARD_DATA = {
       "live_orders": 0,
       "regular_orders": 7,
       "total_orders": 7
+    },
+    {
+      "date": "11/28",
+      "total": 7640,
+      "live": 0,
+      "regular": 7640,
+      "live_orders": 0,
+      "regular_orders": 3,
+      "total_orders": 3
+    },
+    {
+      "date": "11/29",
+      "total": 5360,
+      "live": 0,
+      "regular": 5360,
+      "live_orders": 0,
+      "regular_orders": 2,
+      "total_orders": 2
     }
   ]
 };
