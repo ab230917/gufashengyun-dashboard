@@ -1,0 +1,54 @@
+name: 更新古法身韵看板
+
+on:
+  workflow_dispatch:
+    inputs:
+      month:
+        description: '统计月份（YYYY-MM，留空=自动当月）'
+        required: false
+        default: ''
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 安装依赖与中文字体
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-wqy-microhei
+          pip install --quiet matplotlib numpy
+      - name: 拉取数据
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FORCE_MONTH: ${{ github.event.inputs.month }}
+          OUT_PATH: data.js
+        run: python scripts/gen_data.py
+      - name: 生成截图
+        env:
+          DATA_JS_PATH: data.js
+          SHOT_OUT_DIR: screenshots
+        run: |
+          mkdir -p screenshots
+          python scripts/gen_screenshot.py
+          cp screenshots/看板日报_*.png screenshots/latest.png
+      - name: 提交
+        run: |
+          git config user.name "dashboard-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.js screenshots/latest.png
+          if git diff --staged --quiet; then echo "无变化"; else
+            git commit -m "更新看板数据 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')"
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 看板日报截图
+          path: screenshots/看板日报_*.png
+          retention-days: 30
