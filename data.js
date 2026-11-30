@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-11-30T11:49:01.498070+08:00",
+  "lastUpdated": "2026-11-30T14:12:26.993270+08:00",
   "month": "2026-11",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 373480,
-    "totalRate": 62.25,
-    "regularCompleted": 322560,
+    "totalCompleted": 376160,
+    "totalRate": 62.69,
+    "regularCompleted": 325240,
     "liveCompleted": 50920,
     "liveOrdersCompleted": 18,
-    "leadsCompleted": 97,
-    "totalOrders": 141,
-    "avgOrderValue": 2648,
+    "leadsCompleted": 98,
+    "totalOrders": 142,
+    "avgOrderValue": 2649,
     "leadsTarget": 1010
   },
   "team": [
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 86,
-      "orders": 114,
-      "completed": 305400,
+      "leads": 87,
+      "orders": 115,
+      "completed": 308080,
       "target": 300000,
-      "rate": 101.8,
-      "conversionRate": 132.6,
+      "rate": 102.69,
+      "conversionRate": 132.2,
       "regular": {
-        "completed": 254480,
+        "completed": 257160,
         "target": 185698,
-        "orders_completed": 96
+        "orders_completed": 97
       },
       "live": {
         "completed": 50920,
@@ -127,13 +127,13 @@ const DASHBOARD_DATA = {
         "orders": 9
       },
       {
-        "name": "张涵之小红书",
-        "amount": 15280,
-        "orders": 6
+        "name": "转介绍",
+        "amount": 17060,
+        "orders": 7
       },
       {
-        "name": "转介绍",
-        "amount": 14380,
+        "name": "张涵之小红书",
+        "amount": 15280,
         "orders": 6
       },
       {
@@ -441,6 +441,15 @@ const DASHBOARD_DATA = {
       "live_orders": 1,
       "regular_orders": 9,
       "total_orders": 10
+    },
+    {
+      "date": "11/30",
+      "total": 2680,
+      "live": 0,
+      "regular": 2680,
+      "live_orders": 0,
+      "regular_orders": 1,
+      "total_orders": 1
     }
   ]
 };
