@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-11-30T14:12:26.993270+08:00",
+  "lastUpdated": "2026-11-30T16:10:25.091349+08:00",
   "month": "2026-11",
   "targets": {
     "total": 600000,
@@ -10,9 +10,9 @@ const DASHBOARD_DATA = {
   "summary": {
     "totalCompleted": 376160,
     "totalRate": 62.69,
-    "regularCompleted": 325240,
-    "liveCompleted": 50920,
-    "liveOrdersCompleted": 18,
+    "regularCompleted": 327920,
+    "liveCompleted": 48240,
+    "liveOrdersCompleted": 17,
     "leadsCompleted": 98,
     "totalOrders": 142,
     "avgOrderValue": 2649,
@@ -50,14 +50,14 @@ const DASHBOARD_DATA = {
       "rate": 102.69,
       "conversionRate": 132.2,
       "regular": {
-        "completed": 257160,
+        "completed": 259840,
         "target": 185698,
-        "orders_completed": 97
+        "orders_completed": 98
       },
       "live": {
-        "completed": 50920,
+        "completed": 48240,
         "target": 114000,
-        "orders_completed": 18,
+        "orders_completed": 17,
         "orders_target": 50
       }
     },
@@ -128,8 +128,8 @@ const DASHBOARD_DATA = {
       },
       {
         "name": "转介绍",
-        "amount": 17060,
-        "orders": 7
+        "amount": 19740,
+        "orders": 8
       },
       {
         "name": "张涵之小红书",
@@ -165,8 +165,8 @@ const DASHBOARD_DATA = {
       },
       {
         "name": "张涵之抖音口播",
-        "amount": 13400,
-        "orders": 5
+        "amount": 10720,
+        "orders": 4
       },
       {
         "name": "古法身韵抖音口播",
@@ -183,12 +183,12 @@ const DASHBOARD_DATA = {
   "dailyTrend": [
     {
       "date": "11/01",
-      "total": 10720,
-      "live": 8040,
+      "total": 8040,
+      "live": 5360,
       "regular": 2680,
-      "live_orders": 3,
+      "live_orders": 2,
       "regular_orders": 1,
-      "total_orders": 4
+      "total_orders": 3
     },
     {
       "date": "11/02",
@@ -444,12 +444,12 @@ const DASHBOARD_DATA = {
     },
     {
       "date": "11/30",
-      "total": 2680,
+      "total": 5360,
       "live": 0,
-      "regular": 2680,
+      "regular": 5360,
       "live_orders": 0,
-      "regular_orders": 1,
-      "total_orders": 1
+      "regular_orders": 2,
+      "total_orders": 2
     }
   ]
 };
