@@ -28,14 +28,26 @@ def req(method,url,data=None,headers=None,retries=4):
     for i in range(retries+1):
         try:
             with urlopen(r,timeout=60) as resp:
-                return json.loads(resp.read().decode())
+                d=json.loads(resp.read().decode())
+            # 飞书限流/临时业务错误：HTTP 200 但 body.code != 0
+            code=d.get('code',0)
+            if code not in (0,None):
+                msg=str(d.get('msg',''))[:200]
+                last=RuntimeError(f'feishu code={code} msg={msg}')
+                if i<retries:
+                    print(f'feishu code={code} ({msg}) retry {i+1}/{retries}',file=sys.stderr)
+                    time.sleep(2*(i+1)); continue
+                raise last
+            return d
         except HTTPError as e:
-            # 5xx 服务端错误可重试；4xx 客户错误直接抛
-            if e.code>=500 and e.code<600 and i<retries:
+            body=e.read().decode(errors='replace') if e.fp else ''
+            # 重试条件：5xx 服务端错误；或飞书 1254607（数据未就绪，稍后重试）
+            retryable = (e.code>=500 and e.code<600) or ('1254607' in body) or ('try again later' in body.lower())
+            if retryable and i<retries:
                 last=e
-                print(f'HTTP {e.code} retry {i+1}/{retries}',file=sys.stderr)
+                print(f'HTTP {e.code} retry {i+1}/{retries}: {body[:200]}',file=sys.stderr)
                 time.sleep(2*(i+1)); continue
-            print('HTTP Error',e.code,e.read().decode(),file=sys.stderr); raise
+            print('HTTP Error',e.code,body,file=sys.stderr); raise
         except (TimeoutError, socket.timeout, ConnectionError, OSError) as e:
             if i<retries:
                 last=e
