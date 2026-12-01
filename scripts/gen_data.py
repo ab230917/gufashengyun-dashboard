@@ -16,17 +16,33 @@ OUT=os.environ.get('OUT_PATH','data.js')
 HERE=os.path.dirname(os.path.abspath(OUT)) or '.'
 BJT=timezone(timedelta(hours=8))
 
-def req(method,url,data=None,headers=None):
+import socket
+
+def req(method,url,data=None,headers=None,retries=4):
     headers=headers or {}
     body=None
     if data is not None:
         body=json.dumps(data).encode(); headers['Content-Type']='application/json; charset=utf-8'
     r=Request(url,data=body,headers=headers,method=method)
-    try:
-        with urlopen(r,timeout=30) as resp:
-            return json.loads(resp.read().decode())
-    except HTTPError as e:
-        print('HTTP Error',e.code,e.read().decode(),file=sys.stderr); raise
+    last=None
+    for i in range(retries+1):
+        try:
+            with urlopen(r,timeout=60) as resp:
+                return json.loads(resp.read().decode())
+        except HTTPError as e:
+            # 5xx 服务端错误可重试；4xx 客户错误直接抛
+            if e.code>=500 and e.code<600 and i<retries:
+                last=e
+                print(f'HTTP {e.code} retry {i+1}/{retries}',file=sys.stderr)
+                time.sleep(2*(i+1)); continue
+            print('HTTP Error',e.code,e.read().decode(),file=sys.stderr); raise
+        except (TimeoutError, socket.timeout, ConnectionError, OSError) as e:
+            if i<retries:
+                last=e
+                print(f'{type(e).__name__} retry {i+1}/{retries}',file=sys.stderr)
+                time.sleep(2*(i+1)); continue
+            print('Network Error after retries:',e,file=sys.stderr); raise
+    raise last
 
 def get_token():
     d=req('POST','https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal',{'app_id':APP_ID,'app_secret':APP_SECRET})
