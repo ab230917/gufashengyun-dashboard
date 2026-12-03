@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-01T15:39:06.084479+08:00",
+  "lastUpdated": "2026-12-03T09:51:26.317526+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,13 +8,13 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 2680,
-    "totalRate": 0.45,
-    "regularCompleted": 2680,
+    "totalCompleted": 18760,
+    "totalRate": 3.13,
+    "regularCompleted": 18760,
     "liveCompleted": 0,
     "liveOrdersCompleted": 0,
-    "leadsCompleted": 0,
-    "totalOrders": 1,
+    "leadsCompleted": 4,
+    "totalOrders": 7,
     "avgOrderValue": 2680,
     "leadsTarget": 1010
   },
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 0,
-      "orders": 1,
-      "completed": 2680,
+      "leads": 4,
+      "orders": 7,
+      "completed": 18760,
       "target": 300000,
-      "rate": 0.89,
-      "conversionRate": 0.0,
+      "rate": 6.25,
+      "conversionRate": 175.0,
       "regular": {
-        "completed": 2680,
+        "completed": 18760,
         "target": 185698,
-        "orders_completed": 1
+        "orders_completed": 7
       },
       "live": {
         "completed": 0,
@@ -108,8 +108,13 @@ const DASHBOARD_DATA = {
     "regular": [
       {
         "name": "古法身韵视频号",
-        "amount": 2680,
-        "orders": 1
+        "amount": 13400,
+        "orders": 5
+      },
+      {
+        "name": "古法身韵抖音",
+        "amount": 5360,
+        "orders": 2
       }
     ],
     "live": []
@@ -117,6 +122,24 @@ const DASHBOARD_DATA = {
   "dailyTrend": [
     {
       "date": "12/01",
+      "total": 2680,
+      "live": 0,
+      "regular": 2680,
+      "live_orders": 0,
+      "regular_orders": 1,
+      "total_orders": 1
+    },
+    {
+      "date": "12/02",
+      "total": 13400,
+      "live": 0,
+      "regular": 13400,
+      "live_orders": 0,
+      "regular_orders": 5,
+      "total_orders": 5
+    },
+    {
+      "date": "12/03",
       "total": 2680,
       "live": 0,
       "regular": 2680,
