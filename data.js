@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-04T17:56:05.790853+08:00",
+  "lastUpdated": "2026-12-05T16:57:04.381696+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 29080,
-    "totalRate": 4.85,
-    "regularCompleted": 29080,
+    "totalCompleted": 36720,
+    "totalRate": 6.12,
+    "regularCompleted": 36720,
     "liveCompleted": 0,
     "liveOrdersCompleted": 0,
-    "leadsCompleted": 5,
-    "totalOrders": 11,
-    "avgOrderValue": 2643,
+    "leadsCompleted": 7,
+    "totalOrders": 14,
+    "avgOrderValue": 2622,
     "leadsTarget": 1010
   },
   "team": [
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 5,
-      "orders": 11,
-      "completed": 29080,
+      "leads": 7,
+      "orders": 14,
+      "completed": 36720,
       "target": 300000,
-      "rate": 9.69,
-      "conversionRate": 220.0,
+      "rate": 12.24,
+      "conversionRate": 200.0,
       "regular": {
-        "completed": 29080,
+        "completed": 36720,
         "target": 185698,
-        "orders_completed": 11
+        "orders_completed": 14
       },
       "live": {
         "completed": 0,
@@ -108,18 +108,18 @@ const DASHBOARD_DATA = {
     "regular": [
       {
         "name": "古法身韵视频号",
-        "amount": 21440,
-        "orders": 8
+        "amount": 24120,
+        "orders": 9
+      },
+      {
+        "name": "面转",
+        "amount": 7240,
+        "orders": 3
       },
       {
         "name": "古法身韵抖音",
         "amount": 5360,
         "orders": 2
-      },
-      {
-        "name": "面转",
-        "amount": 2280,
-        "orders": 1
       }
     ],
     "live": []
@@ -160,6 +160,15 @@ const DASHBOARD_DATA = {
       "live_orders": 0,
       "regular_orders": 2,
       "total_orders": 2
+    },
+    {
+      "date": "12/05",
+      "total": 7640,
+      "live": 0,
+      "regular": 7640,
+      "live_orders": 0,
+      "regular_orders": 3,
+      "total_orders": 3
     }
   ]
 };
