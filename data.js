@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-05T16:57:04.381696+08:00",
+  "lastUpdated": "2026-12-07T13:55:02.745411+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,30 +8,30 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 36720,
-    "totalRate": 6.12,
-    "regularCompleted": 36720,
+    "totalCompleted": 54280,
+    "totalRate": 9.05,
+    "regularCompleted": 54280,
     "liveCompleted": 0,
     "liveOrdersCompleted": 0,
-    "leadsCompleted": 7,
-    "totalOrders": 14,
-    "avgOrderValue": 2622,
+    "leadsCompleted": 11,
+    "totalOrders": 21,
+    "avgOrderValue": 2584,
     "leadsTarget": 1010
   },
   "team": [
     {
       "name": "叶小鲲",
       "avatar": "🥋",
-      "leads": 0,
-      "orders": 0,
-      "completed": 0,
+      "leads": 2,
+      "orders": 2,
+      "completed": 5360,
       "target": 300000,
-      "rate": 0.0,
-      "conversionRate": 0.0,
+      "rate": 1.79,
+      "conversionRate": 100.0,
       "regular": {
-        "completed": 0,
+        "completed": 5360,
         "target": 185698,
-        "orders_completed": 0
+        "orders_completed": 2
       },
       "live": {
         "completed": 0,
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 7,
-      "orders": 14,
-      "completed": 36720,
+      "leads": 9,
+      "orders": 19,
+      "completed": 48920,
       "target": 300000,
-      "rate": 12.24,
-      "conversionRate": 200.0,
+      "rate": 16.31,
+      "conversionRate": 211.1,
       "regular": {
-        "completed": 36720,
+        "completed": 48920,
         "target": 185698,
-        "orders_completed": 14
+        "orders_completed": 19
       },
       "live": {
         "completed": 0,
@@ -108,18 +108,28 @@ const DASHBOARD_DATA = {
     "regular": [
       {
         "name": "古法身韵视频号",
-        "amount": 24120,
-        "orders": 9
+        "amount": 29480,
+        "orders": 11
       },
       {
         "name": "面转",
-        "amount": 7240,
-        "orders": 3
+        "amount": 14080,
+        "orders": 6
       },
       {
         "name": "古法身韵抖音",
         "amount": 5360,
         "orders": 2
+      },
+      {
+        "name": "古法身韵小红书",
+        "amount": 2680,
+        "orders": 1
+      },
+      {
+        "name": "转介绍",
+        "amount": 2680,
+        "orders": 1
       }
     ],
     "live": []
@@ -163,12 +173,21 @@ const DASHBOARD_DATA = {
     },
     {
       "date": "12/05",
-      "total": 7640,
+      "total": 14480,
       "live": 0,
-      "regular": 7640,
+      "regular": 14480,
       "live_orders": 0,
-      "regular_orders": 3,
-      "total_orders": 3
+      "regular_orders": 6,
+      "total_orders": 6
+    },
+    {
+      "date": "12/07",
+      "total": 10720,
+      "live": 0,
+      "regular": 10720,
+      "live_orders": 0,
+      "regular_orders": 4,
+      "total_orders": 4
     }
   ]
 };
