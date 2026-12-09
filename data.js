@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-09T10:57:59.343642+08:00",
+  "lastUpdated": "2026-12-09T17:09:59.149797+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 70360,
-    "totalRate": 11.73,
-    "regularCompleted": 70360,
+    "totalCompleted": 75720,
+    "totalRate": 12.62,
+    "regularCompleted": 75720,
     "liveCompleted": 0,
     "liveOrdersCompleted": 0,
-    "leadsCompleted": 15,
-    "totalOrders": 27,
-    "avgOrderValue": 2605,
+    "leadsCompleted": 16,
+    "totalOrders": 29,
+    "avgOrderValue": 2611,
     "leadsTarget": 1010
   },
   "team": [
@@ -23,15 +23,15 @@ const DASHBOARD_DATA = {
       "name": "叶小鲲",
       "avatar": "🥋",
       "leads": 3,
-      "orders": 3,
-      "completed": 8040,
+      "orders": 4,
+      "completed": 10720,
       "target": 300000,
-      "rate": 2.68,
-      "conversionRate": 100.0,
+      "rate": 3.57,
+      "conversionRate": 133.3,
       "regular": {
-        "completed": 8040,
+        "completed": 10720,
         "target": 185698,
-        "orders_completed": 3
+        "orders_completed": 4
       },
       "live": {
         "completed": 0,
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 12,
-      "orders": 24,
-      "completed": 62320,
+      "leads": 13,
+      "orders": 25,
+      "completed": 65000,
       "target": 300000,
-      "rate": 20.77,
-      "conversionRate": 200.0,
+      "rate": 21.67,
+      "conversionRate": 192.3,
       "regular": {
-        "completed": 62320,
+        "completed": 65000,
         "target": 185698,
-        "orders_completed": 24
+        "orders_completed": 25
       },
       "live": {
         "completed": 0,
@@ -108,8 +108,8 @@ const DASHBOARD_DATA = {
     "regular": [
       {
         "name": "古法身韵视频号",
-        "amount": 37520,
-        "orders": 14
+        "amount": 42880,
+        "orders": 16
       },
       {
         "name": "面转",
@@ -196,21 +196,21 @@ const DASHBOARD_DATA = {
     },
     {
       "date": "12/08",
-      "total": 10720,
+      "total": 13400,
       "live": 0,
-      "regular": 10720,
+      "regular": 13400,
       "live_orders": 0,
-      "regular_orders": 4,
-      "total_orders": 4
+      "regular_orders": 5,
+      "total_orders": 5
     },
     {
       "date": "12/09",
-      "total": 2680,
+      "total": 5360,
       "live": 0,
-      "regular": 2680,
+      "regular": 5360,
       "live_orders": 0,
-      "regular_orders": 1,
-      "total_orders": 1
+      "regular_orders": 2,
+      "total_orders": 2
     }
   ]
 };
