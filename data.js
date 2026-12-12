@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-12T10:50:36.554915+08:00",
+  "lastUpdated": "2026-12-12T17:42:49.980122+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 94480,
-    "totalRate": 15.75,
+    "totalCompleted": 102520,
+    "totalRate": 17.09,
     "regularCompleted": 94480,
-    "liveCompleted": 0,
-    "liveOrdersCompleted": 0,
-    "leadsCompleted": 21,
-    "totalOrders": 36,
-    "avgOrderValue": 2624,
+    "liveCompleted": 8040,
+    "liveOrdersCompleted": 3,
+    "leadsCompleted": 24,
+    "totalOrders": 39,
+    "avgOrderValue": 2628,
     "leadsTarget": 1010
   },
   "team": [
@@ -43,21 +43,21 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 18,
-      "orders": 30,
-      "completed": 78400,
+      "leads": 21,
+      "orders": 33,
+      "completed": 86440,
       "target": 300000,
-      "rate": 26.13,
-      "conversionRate": 166.7,
+      "rate": 28.81,
+      "conversionRate": 157.1,
       "regular": {
         "completed": 78400,
         "target": 185698,
         "orders_completed": 30
       },
       "live": {
-        "completed": 0,
+        "completed": 8040,
         "target": 114000,
-        "orders_completed": 0,
+        "orders_completed": 3,
         "orders_target": 50
       }
     },
@@ -137,7 +137,13 @@ const DASHBOARD_DATA = {
         "orders": 1
       }
     ],
-    "live": []
+    "live": [
+      {
+        "name": "古法身韵抖音口播",
+        "amount": 8040,
+        "orders": 3
+      }
+    ]
   },
   "dailyTrend": [
     {
@@ -232,12 +238,12 @@ const DASHBOARD_DATA = {
     },
     {
       "date": "12/12",
-      "total": 5360,
-      "live": 0,
+      "total": 13400,
+      "live": 8040,
       "regular": 5360,
-      "live_orders": 0,
+      "live_orders": 3,
       "regular_orders": 2,
-      "total_orders": 2
+      "total_orders": 5
     }
   ]
 };
