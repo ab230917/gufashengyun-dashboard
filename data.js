@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-14T11:43:08.199208+08:00",
+  "lastUpdated": "2026-12-15T09:24:31.796883+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 126920,
-    "totalRate": 21.15,
-    "regularCompleted": 113520,
+    "totalCompleted": 140320,
+    "totalRate": 23.39,
+    "regularCompleted": 126920,
     "liveCompleted": 13400,
     "liveOrdersCompleted": 5,
     "leadsCompleted": 27,
-    "totalOrders": 49,
-    "avgOrderValue": 2590,
+    "totalOrders": 52,
+    "avgOrderValue": 2698,
     "leadsTarget": 1010
   },
   "team": [
@@ -44,15 +44,15 @@ const DASHBOARD_DATA = {
       "name": "武艳阳",
       "avatar": "💃",
       "leads": 24,
-      "orders": 41,
-      "completed": 106280,
+      "orders": 44,
+      "completed": 119680,
       "target": 300000,
-      "rate": 35.43,
-      "conversionRate": 170.8,
+      "rate": 39.89,
+      "conversionRate": 183.3,
       "regular": {
-        "completed": 92880,
+        "completed": 106280,
         "target": 185698,
-        "orders_completed": 36
+        "orders_completed": 39
       },
       "live": {
         "completed": 13400,
@@ -108,8 +108,8 @@ const DASHBOARD_DATA = {
     "regular": [
       {
         "name": "古法身韵视频号",
-        "amount": 53600,
-        "orders": 20
+        "amount": 56280,
+        "orders": 21
       },
       {
         "name": "面转",
@@ -118,8 +118,8 @@ const DASHBOARD_DATA = {
       },
       {
         "name": "古法身韵抖音",
-        "amount": 13400,
-        "orders": 5
+        "amount": 24120,
+        "orders": 7
       },
       {
         "name": "古法身韵小红书",
@@ -263,6 +263,15 @@ const DASHBOARD_DATA = {
       "live_orders": 2,
       "regular_orders": 6,
       "total_orders": 8
+    },
+    {
+      "date": "12/14",
+      "total": 13400,
+      "live": 0,
+      "regular": 13400,
+      "live_orders": 0,
+      "regular_orders": 3,
+      "total_orders": 3
     }
   ]
 };
