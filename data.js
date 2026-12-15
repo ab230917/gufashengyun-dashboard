@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-15T09:24:31.796883+08:00",
+  "lastUpdated": "2026-12-15T12:06:46.016459+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 140320,
-    "totalRate": 23.39,
-    "regularCompleted": 126920,
+    "totalCompleted": 153320,
+    "totalRate": 25.55,
+    "regularCompleted": 139920,
     "liveCompleted": 13400,
     "liveOrdersCompleted": 5,
-    "leadsCompleted": 27,
-    "totalOrders": 52,
-    "avgOrderValue": 2698,
+    "leadsCompleted": 30,
+    "totalOrders": 57,
+    "avgOrderValue": 2689,
     "leadsTarget": 1010
   },
   "team": [
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 24,
-      "orders": 44,
-      "completed": 119680,
+      "leads": 27,
+      "orders": 49,
+      "completed": 132680,
       "target": 300000,
-      "rate": 39.89,
-      "conversionRate": 183.3,
+      "rate": 44.23,
+      "conversionRate": 181.5,
       "regular": {
-        "completed": 106280,
+        "completed": 119280,
         "target": 185698,
-        "orders_completed": 39
+        "orders_completed": 44
       },
       "live": {
         "completed": 13400,
@@ -112,14 +112,14 @@ const DASHBOARD_DATA = {
         "orders": 21
       },
       {
+        "name": "古法身韵抖音",
+        "amount": 34440,
+        "orders": 11
+      },
+      {
         "name": "面转",
         "amount": 27760,
         "orders": 12
-      },
-      {
-        "name": "古法身韵抖音",
-        "amount": 24120,
-        "orders": 7
       },
       {
         "name": "古法身韵小红书",
@@ -128,8 +128,8 @@ const DASHBOARD_DATA = {
       },
       {
         "name": "转介绍",
-        "amount": 5360,
-        "orders": 2
+        "amount": 8040,
+        "orders": 3
       },
       {
         "name": "张涵之抖音",
@@ -266,12 +266,21 @@ const DASHBOARD_DATA = {
     },
     {
       "date": "12/14",
-      "total": 13400,
+      "total": 16080,
       "live": 0,
-      "regular": 13400,
+      "regular": 16080,
       "live_orders": 0,
-      "regular_orders": 3,
-      "total_orders": 3
+      "regular_orders": 4,
+      "total_orders": 4
+    },
+    {
+      "date": "12/15",
+      "total": 10320,
+      "live": 0,
+      "regular": 10320,
+      "live_orders": 0,
+      "regular_orders": 4,
+      "total_orders": 4
     }
   ]
 };
