@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-20T21:19:02.143756+08:00",
+  "lastUpdated": "2026-12-22T12:49:28.176878+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 252120,
-    "totalRate": 42.02,
-    "regularCompleted": 219960,
+    "totalCompleted": 255700,
+    "totalRate": 42.62,
+    "regularCompleted": 223540,
     "liveCompleted": 32160,
     "liveOrdersCompleted": 12,
-    "leadsCompleted": 50,
-    "totalOrders": 97,
-    "avgOrderValue": 2599,
+    "leadsCompleted": 54,
+    "totalOrders": 99,
+    "avgOrderValue": 2582,
     "leadsTarget": 1010
   },
   "team": [
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 46,
-      "orders": 81,
-      "completed": 211660,
+      "leads": 50,
+      "orders": 83,
+      "completed": 215240,
       "target": 300000,
-      "rate": 70.55,
-      "conversionRate": 176.1,
+      "rate": 71.75,
+      "conversionRate": 166.0,
       "regular": {
-        "completed": 179500,
+        "completed": 183080,
         "target": 185698,
-        "orders_completed": 69
+        "orders_completed": 71
       },
       "live": {
         "completed": 32160,
@@ -108,18 +108,18 @@ const DASHBOARD_DATA = {
     "regular": [
       {
         "name": "古法身韵视频号",
-        "amount": 89820,
-        "orders": 34
+        "amount": 95180,
+        "orders": 36
       },
       {
         "name": "面转",
-        "amount": 57400,
-        "orders": 25
+        "amount": 55120,
+        "orders": 24
       },
       {
         "name": "古法身韵抖音",
-        "amount": 43660,
-        "orders": 16
+        "amount": 44160,
+        "orders": 17
       },
       {
         "name": "古法身韵小红书",
@@ -320,12 +320,21 @@ const DASHBOARD_DATA = {
     },
     {
       "date": "12/20",
-      "total": 32040,
+      "total": 29760,
       "live": 5360,
-      "regular": 26680,
+      "regular": 24400,
       "live_orders": 2,
-      "regular_orders": 12,
-      "total_orders": 14
+      "regular_orders": 11,
+      "total_orders": 13
+    },
+    {
+      "date": "12/21",
+      "total": 5860,
+      "live": 0,
+      "regular": 5860,
+      "live_orders": 0,
+      "regular_orders": 3,
+      "total_orders": 3
     }
   ]
 };
