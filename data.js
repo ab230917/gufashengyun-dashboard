@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-22T12:49:28.176878+08:00",
+  "lastUpdated": "2026-12-22T17:48:55.824925+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 255700,
-    "totalRate": 42.62,
-    "regularCompleted": 223540,
+    "totalCompleted": 263240,
+    "totalRate": 43.87,
+    "regularCompleted": 231080,
     "liveCompleted": 32160,
     "liveOrdersCompleted": 12,
-    "leadsCompleted": 54,
-    "totalOrders": 99,
-    "avgOrderValue": 2582,
+    "leadsCompleted": 56,
+    "totalOrders": 102,
+    "avgOrderValue": 2580,
     "leadsTarget": 1010
   },
   "team": [
@@ -43,16 +43,16 @@ const DASHBOARD_DATA = {
     {
       "name": "武艳阳",
       "avatar": "💃",
-      "leads": 50,
-      "orders": 83,
-      "completed": 215240,
+      "leads": 52,
+      "orders": 85,
+      "completed": 220600,
       "target": 300000,
-      "rate": 71.75,
-      "conversionRate": 166.0,
+      "rate": 73.53,
+      "conversionRate": 163.5,
       "regular": {
-        "completed": 183080,
+        "completed": 188440,
         "target": 185698,
-        "orders_completed": 71
+        "orders_completed": 73
       },
       "live": {
         "completed": 32160,
@@ -86,15 +86,15 @@ const DASHBOARD_DATA = {
       "name": "刘蓉",
       "avatar": "🌷",
       "leads": 0,
-      "orders": 0,
-      "completed": 0,
+      "orders": 1,
+      "completed": 2180,
       "target": 0,
       "rate": 0,
       "conversionRate": 0.0,
       "regular": {
-        "completed": 0,
+        "completed": 2180,
         "target": 0,
-        "orders_completed": 0
+        "orders_completed": 1
       },
       "live": {
         "completed": 0,
@@ -108,8 +108,8 @@ const DASHBOARD_DATA = {
     "regular": [
       {
         "name": "古法身韵视频号",
-        "amount": 95180,
-        "orders": 36
+        "amount": 97360,
+        "orders": 37
       },
       {
         "name": "面转",
@@ -118,8 +118,8 @@ const DASHBOARD_DATA = {
       },
       {
         "name": "古法身韵抖音",
-        "amount": 44160,
-        "orders": 17
+        "amount": 46840,
+        "orders": 18
       },
       {
         "name": "古法身韵小红书",
@@ -135,6 +135,11 @@ const DASHBOARD_DATA = {
         "name": "张涵之抖音",
         "amount": 8040,
         "orders": 3
+      },
+      {
+        "name": "舞号门抖音",
+        "amount": 2680,
+        "orders": 1
       }
     ],
     "live": [
@@ -332,6 +337,15 @@ const DASHBOARD_DATA = {
       "total": 5860,
       "live": 0,
       "regular": 5860,
+      "live_orders": 0,
+      "regular_orders": 3,
+      "total_orders": 3
+    },
+    {
+      "date": "12/22",
+      "total": 7540,
+      "live": 0,
+      "regular": 7540,
       "live_orders": 0,
       "regular_orders": 3,
       "total_orders": 3
