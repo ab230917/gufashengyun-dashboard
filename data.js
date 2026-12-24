@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-24T09:32:03.154722+08:00",
+  "lastUpdated": "2026-12-24T11:32:59.632877+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 263240,
-    "totalRate": 43.87,
+    "totalCompleted": 271280,
+    "totalRate": 45.21,
     "regularCompleted": 231080,
-    "liveCompleted": 32160,
-    "liveOrdersCompleted": 12,
+    "liveCompleted": 40200,
+    "liveOrdersCompleted": 15,
     "leadsCompleted": 56,
-    "totalOrders": 102,
-    "avgOrderValue": 2580,
+    "totalOrders": 105,
+    "avgOrderValue": 2583,
     "leadsTarget": 1010
   },
   "team": [
@@ -65,8 +65,8 @@ const DASHBOARD_DATA = {
       "name": "张涵之",
       "avatar": "🌼",
       "leads": 0,
-      "orders": 0,
-      "completed": 0,
+      "orders": 2,
+      "completed": 5360,
       "target": 0,
       "rate": 0,
       "conversionRate": 0.0,
@@ -76,9 +76,9 @@ const DASHBOARD_DATA = {
         "orders_completed": 0
       },
       "live": {
-        "completed": 0,
+        "completed": 5360,
         "target": 0,
-        "orders_completed": 0,
+        "orders_completed": 2,
         "orders_target": 0
       }
     },
@@ -86,8 +86,8 @@ const DASHBOARD_DATA = {
       "name": "刘蓉",
       "avatar": "🌷",
       "leads": 0,
-      "orders": 1,
-      "completed": 2180,
+      "orders": 2,
+      "completed": 4860,
       "target": 0,
       "rate": 0,
       "conversionRate": 0.0,
@@ -97,9 +97,9 @@ const DASHBOARD_DATA = {
         "orders_completed": 1
       },
       "live": {
-        "completed": 0,
+        "completed": 2680,
         "target": 0,
-        "orders_completed": 0,
+        "orders_completed": 1,
         "orders_target": 0
       }
     }
@@ -145,8 +145,8 @@ const DASHBOARD_DATA = {
     "live": [
       {
         "name": "张涵之视频号口播",
-        "amount": 21440,
-        "orders": 8
+        "amount": 29480,
+        "orders": 11
       },
       {
         "name": "古法身韵抖音口播",
@@ -348,6 +348,15 @@ const DASHBOARD_DATA = {
       "regular": 7540,
       "live_orders": 0,
       "regular_orders": 3,
+      "total_orders": 3
+    },
+    {
+      "date": "12/24",
+      "total": 8040,
+      "live": 8040,
+      "regular": 0,
+      "live_orders": 3,
+      "regular_orders": 0,
       "total_orders": 3
     }
   ]
