@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-22T17:48:55.824925+08:00",
+  "lastUpdated": "2026-12-24T09:32:03.154722+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
