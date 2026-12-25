@@ -1,5 +1,5 @@
 const DASHBOARD_DATA = {
-  "lastUpdated": "2026-12-24T11:32:59.632877+08:00",
+  "lastUpdated": "2026-12-25T20:04:07.531172+08:00",
   "month": "2026-12",
   "targets": {
     "total": 600000,
@@ -8,14 +8,14 @@ const DASHBOARD_DATA = {
     "liveOrders": 100
   },
   "summary": {
-    "totalCompleted": 271280,
-    "totalRate": 45.21,
+    "totalCompleted": 284680,
+    "totalRate": 47.45,
     "regularCompleted": 231080,
-    "liveCompleted": 40200,
-    "liveOrdersCompleted": 15,
+    "liveCompleted": 53600,
+    "liveOrdersCompleted": 20,
     "leadsCompleted": 56,
-    "totalOrders": 105,
-    "avgOrderValue": 2583,
+    "totalOrders": 110,
+    "avgOrderValue": 2588,
     "leadsTarget": 1010
   },
   "team": [
@@ -44,20 +44,20 @@ const DASHBOARD_DATA = {
       "name": "武艳阳",
       "avatar": "💃",
       "leads": 52,
-      "orders": 85,
-      "completed": 220600,
+      "orders": 86,
+      "completed": 223280,
       "target": 300000,
-      "rate": 73.53,
-      "conversionRate": 163.5,
+      "rate": 74.43,
+      "conversionRate": 165.4,
       "regular": {
         "completed": 188440,
         "target": 185698,
         "orders_completed": 73
       },
       "live": {
-        "completed": 32160,
+        "completed": 34840,
         "target": 114000,
-        "orders_completed": 12,
+        "orders_completed": 13,
         "orders_target": 50
       }
     },
@@ -65,8 +65,8 @@ const DASHBOARD_DATA = {
       "name": "张涵之",
       "avatar": "🌼",
       "leads": 0,
-      "orders": 2,
-      "completed": 5360,
+      "orders": 4,
+      "completed": 10720,
       "target": 0,
       "rate": 0,
       "conversionRate": 0.0,
@@ -76,9 +76,9 @@ const DASHBOARD_DATA = {
         "orders_completed": 0
       },
       "live": {
-        "completed": 5360,
+        "completed": 10720,
         "target": 0,
-        "orders_completed": 2,
+        "orders_completed": 4,
         "orders_target": 0
       }
     },
@@ -86,8 +86,8 @@ const DASHBOARD_DATA = {
       "name": "刘蓉",
       "avatar": "🌷",
       "leads": 0,
-      "orders": 2,
-      "completed": 4860,
+      "orders": 4,
+      "completed": 10220,
       "target": 0,
       "rate": 0,
       "conversionRate": 0.0,
@@ -97,9 +97,9 @@ const DASHBOARD_DATA = {
         "orders_completed": 1
       },
       "live": {
-        "completed": 2680,
+        "completed": 8040,
         "target": 0,
-        "orders_completed": 1,
+        "orders_completed": 3,
         "orders_target": 0
       }
     }
@@ -145,8 +145,8 @@ const DASHBOARD_DATA = {
     "live": [
       {
         "name": "张涵之视频号口播",
-        "amount": 29480,
-        "orders": 11
+        "amount": 37520,
+        "orders": 14
       },
       {
         "name": "古法身韵抖音口播",
@@ -155,6 +155,11 @@ const DASHBOARD_DATA = {
       },
       {
         "name": "张涵之抖音口播",
+        "amount": 5360,
+        "orders": 2
+      },
+      {
+        "name": "古法身韵视频号口播",
         "amount": 2680,
         "orders": 1
       }
@@ -352,12 +357,21 @@ const DASHBOARD_DATA = {
     },
     {
       "date": "12/24",
-      "total": 8040,
-      "live": 8040,
+      "total": 10720,
+      "live": 10720,
       "regular": 0,
-      "live_orders": 3,
+      "live_orders": 4,
       "regular_orders": 0,
-      "total_orders": 3
+      "total_orders": 4
+    },
+    {
+      "date": "12/25",
+      "total": 10720,
+      "live": 10720,
+      "regular": 0,
+      "live_orders": 4,
+      "regular_orders": 0,
+      "total_orders": 4
     }
   ]
 };
